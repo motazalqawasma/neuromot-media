@@ -61,10 +61,12 @@
   "5c_carousel": "done (scheduled 18:00): postId 8536b58e-d566-4ce5-98ae-689360ba8d76 = IG carousel pub 11cf89d9-27fe-4981-a7a5-35a04a91fe6f, FB slideshow reel pub 35619e3d-76df-48f2-a910-12b9f3111a59, TikTok video pub 383745d6-4c53-47d2-81e7-fd784f64fe7f. vidIQ images s1-6: d84358c9, f7f52b7c, fa25c78b, cc6748c9, b83c2a3d, 3b5b9018; reel 35fea1bd-50ea-4773-ad6f-2772933b9cb2.",
   "youtube_url": "https://www.youtube.com/watch?v=fjZmcIrkN9o (private until 16:00)",
   "reminders": "done: send_later 11:08 trig_01QagxmRw3mzrATmJFwygj54, 16:05 trig_017ZBEjLr7jKS7c7U1efWHaX, 18:05 trig_01SvddkDJGZPNa9yb3ckfVq1",
-  "9_report_ready": "done ~10:51 push: ready report"
+  "9_report_ready": "done ~10:51 push: ready report",
+  "6_review_video": "partial 11:08: IG https://www.instagram.com/reel/DgUdhRhhh-2/ + FB https://www.facebook.com/reel/29240737392231307 completed; live push sent. TikTok carousel scheduled 11:15. Like / question comment / pin NOT done (no browser in cloud)."
  },
  "step1_done": true,
  "all_done": false,
  "step1_note": "STEP 1 done except the Gemini keyframes + clips (built-in browser lost at ~21:40; AI Pro also ended 11-25). STEP 2: try Gemini keyframes (prompts in plans/2026-11-29.md); if not possible, Half 1 = real photos + Remotion zoom (v3) and say so.",
- "reminders_set": true
+ "reminders_set": true,
+ "live_notified_1100": true
 }
