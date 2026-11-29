@@ -1,0 +1,10 @@
+Photos for Brain Story #13 (CT, Tue 2026-12-01). All from Wikimedia Commons, checked by eye 2026-11-29: no women visible in the files to use (crops remove background people).
+hounsfield_1996.jpg / _crop.jpg - File:Godfrey Hounsfield (1996).jpg - History of Modern Biomedicine Research Group (Witness Seminar 1996) - CC BY-SA 4.0. USE the _crop (background attendees cut).
+emi_lausanne_1975.jpg / _gantry.jpg - File:1er EMI-scanner de la tete (Lausanne Hopital Cantonal ).jpg - Wipfer - CC BY-SA 4.0. USE the _gantry crop only (original shows a patient's body).
+ct_prototype_drawing.png - File:CT scanner prototype.png - AlexGustschin - CC BY-SA 4.0 (Hounsfield's first prototype, labelled).
+atkinson_morley_1.jpg / _crop.jpg - File:Atkinson Morley Hospital, Wimbledon - geograph.org.uk - 1989224.jpg - Richard Rogerson - CC BY-SA 2.0. USE the _crop (two small workers cut).
+atkinson_morley_2.jpg - File:The Atkinson Morley Hospital - geograph.org.uk - 2017853.jpg - Bill Boaden - CC BY-SA 2.0 (if downloaded; check by eye).
+emi_image_1977.jpg - File:IMAGE realisee avec EMI-bodyscanner 1977.jpg - Wipfer - CC BY-SA 4.0 (if downloaded; check by eye).
+lathe_prototype_rimg0277.jpg - File:RIMG0277.JPG (if downloaded; check licence on Commons before use).
+emi1010.jpg - File:Emi1010.jpg - Philip Cosson - Public domain (first commercial CT head scanner; if downloaded).
+On-screen credit line: "Photos: Wikimedia Commons (CC BY-SA / PD) · AI scenes: Gemini" (no AI label on scenes, NO AI LABEL rule).

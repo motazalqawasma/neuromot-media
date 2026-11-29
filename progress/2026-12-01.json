@@ -12,7 +12,19 @@
   "words": "progress/2026-12-01-CT-words.json",
   "photos": "photos/2026-12-01-CT/",
   "keyframes": "examples/brain-story-CT/ai/",
-  "plan": "plans/2026-12-01.md"
+  "plan": "plans/2026-12-01.md",
+  "cover": "banners/2026-12-01-CT-cover-9x16.jpg",
+  "cover_src": "examples/brain-story-CT/src/Cover.tsx (+CoverRoot.tsx; public/ = ai/kf1.jpg)",
+  "keyframes_list": [
+   "examples/brain-story-CT/ai/kf1.jpg glass head dark",
+   "kf2.jpg X-ray ring + beams",
+   "kf3.jpg head in glass slices",
+   "kf4.jpg slice with frontal cyst",
+   "kf5.jpg air bubbles in ventricles",
+   "kf6.jpg lathe-bed lab machine",
+   "kf7.jpg vinyl record -> CT ring"
+  ],
+  "clips": []
  },
  "facts": [
   "1 Oct 1971, Atkinson Morley Hospital, Wimbledon, London: first clinical CT head scan, EMI prototype, radiologist James Ambrose + engineer Godfrey Hounsfield - Schulz, Stein, Pelc. How CT happened. J Med Imaging 2021 (PMC8555965, CC BY 4.0) + IEEE Spectrum 2023 + Nobel Prize 'Perspectives' 1979",
@@ -46,7 +58,11 @@
   "0b_plan": "done: PLAN.md, analytics/lessons.md (fixes 2026-11-29), Bovie progress read",
   "1_topic": "done (facts above, 2+ sources each)",
   "2_script": "done progress/2026-12-01-CT-script.txt (142 words)",
-  "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow SGIVLFASycLHd3dhx6hP, 2x860 credits), 56.5 s (take 2 = 56.7 s kept). Scribe word times progress/2026-12-01-CT-words.json (311 credits). Clean pauses at each paragraph."
+  "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow SGIVLFASycLHd3dhx6hP, 2x860 credits), 56.5 s (take 2 = 56.7 s kept). Scribe word times progress/2026-12-01-CT-words.json (311 credits). Clean pauses at each paragraph.",
+  "gemini": "keyframes done kf1-7 (Nano Banana, one chat gemini.google.com/app/eaeada8cb8d70846, Portrait 9:16, 768x1376, no people). Clips NOT possible: account is on the free plan, 'Create video' shows 'Upgrade to create videos' (never buy). STEP 2: use keyframes as stills with slow push-ins + Remotion motion; no clips.",
+  "photos": "done photos/2026-12-01-CT (+CREDITS.txt): hounsfield_1996_crop, emi_lausanne_1975_gantry, ct_prototype_drawing, atkinson_morley_1_crop (+ others if the background download got them). Checked by eye; crops remove background people / patient; no women; no blur needed.",
+  "4_cover": "done banners/2026-12-01-CT-cover-9x16.jpg (Remotion Cover.tsx, kf1 background, 'NO WAY TO SEE INSIDE A HEAD.', Beatles' record company line, '1 SCAN = 9 DAYS' box, BRAIN STORY #13, TRUE CASE 1971, 'THE FIRST CT SCAN' at y 1400; bottom 20% free; no AI label; no Canva)."
  },
- "step1_done": false
+ "step1_done": true,
+ "step1_note": "STEP 1 done. No Gemini clips (free plan, video locked). STEP 2: render v4-style Half 1 from kf1-7 stills + Remotion motion, Half 2 real photos; carousel slides 1-3 can reuse kf4/kf7/kf6."
 }
