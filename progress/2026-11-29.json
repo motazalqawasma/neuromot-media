@@ -54,7 +54,8 @@
   "gemini": "NOT made in STEP 1: the built-in browser tools vanished at ~21:40 Hebron when the computer disconnected from the bridge (and on 11-25 Gemini said AI Pro ended, Create video locked). Push sent to Motaz at once. Keyframe prompts are in plans/2026-11-29.md for STEP 2 or a desktop task.",
   "photos": "done photos/2026-11-29-BOVIE (cushing_portrait.jpg PD; cushing_theatre_gown.jpg Wellcome CC BY 4.0; bovie_unit_01/02.jpg CC BY-SA 4.0 Jmh2o; CREDITS.txt). Wikimedia 429 most of the night, got them with waits. No women, no blur needed (checked by eye).",
   "catchup_start": "Catch-up run Sun 2026-11-29 10:36 Hebron (cloud, no built-in browser). STEP 2 never ran Sat night; no vidIQ posts existed.",
-  "5_video": "done videos/2026-11-29-BOVIE.mp4 (55.4 s, 1080x1920, -15.2 LUFS, no black/freeze, frames checked by eye). v3 style: no Gemini (no browser); Half 1 = Remotion brain-bleed / electric-seal graphics + real Bovie unit photo + $1 coin. Source examples/brain-story-BOVIE/src/Video.tsx."
+  "5_video": "done videos/2026-11-29-BOVIE.mp4 (55.4 s, 1080x1920, -15.2 LUFS, no black/freeze, frames checked by eye). v3 style: no Gemini (no browser); Half 1 = Remotion brain-bleed / electric-seal graphics + real Bovie unit photo + $1 coin. Source examples/brain-story-BOVIE/src/Video.tsx.",
+  "5_published": "done (catch-up ~10:52): draft 1 postId a1dd702e-7891-452f-a59b-6132742b449a at 11:02 (late, LATE RUN TIMES) = IG reel pub 140e1471-8f66-4f63-bb91-5f212b34bb2b, FB video pub b0af0e92-687e-4331-bfb1-5338d91ba114. Draft 2 postId 86ac1b86-50b4-4e78-bb8b-960a52b2dba8 YouTube pub 861ca638-85ee-4525-8185-2f4692a75429 (public at 16:00, thumbnail = cover). vidIQ media: video 62b3f53c-4735-40d6-818c-ea1f5d92dfc1, cover c01a0d74-463f-46cf-baea-ad27d0832cd7. No first comment (vidIQ has none; review needs browser)."
  },
  "step1_done": true,
  "all_done": false,
