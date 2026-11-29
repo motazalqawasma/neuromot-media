@@ -66,11 +66,13 @@
   "6_review_video_1440": "catch-up 14:40: vidIQ status IG/FB completed, TikTok carousel delivered; like/question comment/pin still NOT done (no browser). checks.md written.",
   "7_replies": "not done 14:40: no browser; 0 viewer comments on IG Bovie reel (vidIQ insights).",
   "8_analysis": "done 14:40 (IG only, vidIQ owner insights): log.md + lessons.md; Bovie 175 plays 5.5 h, 13.0 s watch.",
-  "9_report_1440": "done 14:40 push"
+  "9_report_1440": "done 14:40 push",
+  "6_review_youtube": "16:05: vidIQ status completed, https://www.youtube.com/watch?v=fjZmcIrkN9o (scheduled public 16:00); live push sent. Brain Stories playlist + pinned question comment + like NOT done (no browser in cloud)."
  },
  "step1_done": true,
  "all_done": false,
  "step1_note": "STEP 1 done except the Gemini keyframes + clips (built-in browser lost at ~21:40; AI Pro also ended 11-25). STEP 2: try Gemini keyframes (prompts in plans/2026-11-29.md); if not possible, Half 1 = real photos + Remotion zoom (v3) and say so.",
  "reminders_set": true,
- "live_notified_1100": true
+ "live_notified_1100": true,
+ "live_notified_yt": true
 }
