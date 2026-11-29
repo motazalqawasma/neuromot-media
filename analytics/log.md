@@ -2,6 +2,17 @@
 
 One section per daily analysis. Newest at the top. Views are as seen at the time of the check.
 
+## 2026-11-29 (Sunday 14:40 Hebron - Bovie/Cushing 1926 day, Brain Story #12; vidIQ Instagram owner insights; catch-up run, no browser)
+
+| Reel (age) | IG plays | avg watch | skip rate | likes | saves | shares | comments |
+|---|---|---|---|---|---|---|---|
+| Bovie 55 s (~5.5 h, posted 11:02 late) | 175 | 13.0 s (23.6%) | 57.4% | 1 | 0 | 0 | 0 |
+| Moniz 49 s (3 days) | 162 | 8.2 s (16.7%) | 55.5% | 2 | 1 | 2 | 0 |
+| Dandy 50 s (5 days) | 120 | 7.0 s (13.9%) | 59.3% | 2 | 0 | 0 | 2 (ours) |
+| Godlee 50 s (7 days) | 249 | 10.1 s (20.2%) | 60.1% | 4 | 1 | 0 | 2 (ours) |
+
+Bovie passed Moniz's whole 3-day total in 5.5 h and has the best IG watch time since Phineas Gage (13.0 s vs 15.5 s). It was made in v3 style (Remotion graphics + real photos, no Gemini) because the browser was gone. 0 real viewer comments (12th video in a row). Instagram followers: 15. TikTok/FB/YouTube numbers not read (no browser; Metricool not used this run). Moniz (11-26) had no analysis on its day - numbers above.
+
 ## 2026-11-24 (Tuesday 18:20 Hebron - Dandy 1918 day, Brain Story #10; vidIQ Instagram owner insights)
 
 | Reel (age) | IG plays | avg watch | skip rate | likes | saves | comments |

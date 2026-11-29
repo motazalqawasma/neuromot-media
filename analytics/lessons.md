@@ -2,6 +2,20 @@
 
 After every published video, the run compares ALL past videos and carousels, names the 3 biggest weak points (views, hook, retention, likes, comments, followers), the mistake behind each, 1–3 fixes for the next video, and judges whether earlier fixes worked. Newest at the top.
 
+## 2026-11-29 (Bovie/Cushing 1926, Brain Story #12; 14:40 catch-up, IG numbers only)
+
+**Verdict on fix from 2026-11-24** (no question card before the end, picture change every ~2 s in the first 6 s, twist promised by second 3): WORKED (early sign). Moniz 8.2 s, Bovie 13.0 s watch vs Dandy 7.0 s; Bovie 175 plays in 5.5 h (best start since Godlee).
+
+**Weak points**
+1. COMMENTS: 0 real viewer comments again (12th video). Mistake: the question comment / like / pin were not done on 11-26 and 11-29 (no browser in the cloud), so the post has no first comment to answer.
+2. LIKES: 1 like per 175 plays (0.6 per 100). Mistake: no clear "tap like if..." moment; the ask is only at the end where ~75% have left.
+3. FOLLOWERS: Instagram still 15 followers. Mistake: no series hook ("part 2 on Tuesday").
+
+**Fixes for the next video (Tue 2026-12-01)**
+- Keep the 11-24 fix and the v3 Remotion fast-cut style for the first 6 s (it did as well as or better than Gemini clips).
+- Add one spoken series line near the end: "Next Tuesday: the next tool that changed brain surgery. Follow so you don't miss it."
+- Put a small top bar "Comment 1 or 2" at ~20-25 s (not at 8-13 s), and do the question comment as soon as a browser is available.
+
 ## 2026-11-24 (Dandy 1918, Brain Story #10; 18:05 review)
 
 **Weak points**

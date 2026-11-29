@@ -1,3 +1,14 @@
+## 2026-11-29 14:40 review (BOVIE 10:00 posts, catch-up run, no browser)
+
+| App | 1 live | 2 cover | 3 like | 4 question comment | 5 pinned | 6 caption |
+|---|---|---|---|---|---|---|
+| Instagram reel DgUdhRhhh-2 | ✅ (vidIQ completed, 175 plays) | ✅ cover = first frame (vidIQ) | ❌ no browser | ❌ no browser | ❌ no browser | ✅ (vidIQ text) |
+| Facebook reel 29240737392231307 | ✅ (vidIQ completed) | ✅ | ❌ no browser | ❌ no browser | - | ✅ |
+| TikTok carousel 7713519451441745153 | ✅ delivered (vidIQ; Motaz to check it is public) | ✅ slide 1 | ❌ no browser | ❌ no browser | ❌ | ✅ |
+| YouTube Short fjZmcIrkN9o | scheduled 16:00 (private now) | thumbnail = cover (vidIQ) | - | - | - | - |
+
+Carousel (IG + FB slideshow reel + TikTok video) scheduled 18:00 in vidIQ. 16:05 and 18:05 reminders are set. No CAPTCHA.
+
 ## 2026-11-24 18:07 review (DANDY carousel posts + evening answers)
 
 | App | live | like | question comment (with my answer) | evening answer under 10:00 question |

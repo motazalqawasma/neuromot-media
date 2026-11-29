@@ -62,7 +62,11 @@
   "youtube_url": "https://www.youtube.com/watch?v=fjZmcIrkN9o (private until 16:00)",
   "reminders": "done: send_later 11:08 trig_01QagxmRw3mzrATmJFwygj54, 16:05 trig_017ZBEjLr7jKS7c7U1efWHaX, 18:05 trig_01SvddkDJGZPNa9yb3ckfVq1",
   "9_report_ready": "done ~10:51 push: ready report",
-  "6_review_video": "partial 11:08: IG https://www.instagram.com/reel/DgUdhRhhh-2/ + FB https://www.facebook.com/reel/29240737392231307 completed; live push sent. TikTok carousel scheduled 11:15. Like / question comment / pin NOT done (no browser in cloud)."
+  "6_review_video": "partial 11:08: IG https://www.instagram.com/reel/DgUdhRhhh-2/ + FB https://www.facebook.com/reel/29240737392231307 completed; live push sent. TikTok carousel scheduled 11:15. Like / question comment / pin NOT done (no browser in cloud).",
+  "6_review_video_1440": "catch-up 14:40: vidIQ status IG/FB completed, TikTok carousel delivered; like/question comment/pin still NOT done (no browser). checks.md written.",
+  "7_replies": "not done 14:40: no browser; 0 viewer comments on IG Bovie reel (vidIQ insights).",
+  "8_analysis": "done 14:40 (IG only, vidIQ owner insights): log.md + lessons.md; Bovie 175 plays 5.5 h, 13.0 s watch.",
+  "9_report_1440": "done 14:40 push"
  },
  "step1_done": true,
  "all_done": false,
