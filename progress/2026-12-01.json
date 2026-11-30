@@ -24,7 +24,10 @@
    "kf6.jpg lathe-bed lab machine",
    "kf7.jpg vinyl record -> CT ring"
   ],
-  "clips": []
+  "clips": [],
+  "video": "videos/2026-12-01-CT.mp4",
+  "slidereel": "videos/2026-12-01-CT-slidereel.mp4",
+  "carousel": "banners/2026-12-01-CT-carousel/"
  },
  "facts": [
   "1 Oct 1971, Atkinson Morley Hospital, Wimbledon, London: first clinical CT head scan, EMI prototype, radiologist James Ambrose + engineer Godfrey Hounsfield - Schulz, Stein, Pelc. How CT happened. J Med Imaging 2021 (PMC8555965, CC BY 4.0) + IEEE Spectrum 2023 + Nobel Prize 'Perspectives' 1979",
@@ -61,8 +64,11 @@
   "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow SGIVLFASycLHd3dhx6hP, 2x860 credits), 56.5 s (take 2 = 56.7 s kept). Scribe word times progress/2026-12-01-CT-words.json (311 credits). Clean pauses at each paragraph.",
   "gemini": "keyframes done kf1-7 (Nano Banana, one chat gemini.google.com/app/eaeada8cb8d70846, Portrait 9:16, 768x1376, no people). Clips NOT possible: account is on the free plan, 'Create video' shows 'Upgrade to create videos' (never buy). STEP 2: use keyframes as stills with slow push-ins + Remotion motion; no clips.",
   "photos": "done photos/2026-12-01-CT (+CREDITS.txt): hounsfield_1996_crop, emi_lausanne_1975_gantry, ct_prototype_drawing, atkinson_morley_1_crop (+ others if the background download got them). Checked by eye; crops remove background people / patient; no women; no blur needed.",
-  "4_cover": "done banners/2026-12-01-CT-cover-9x16.jpg (Remotion Cover.tsx, kf1 background, 'NO WAY TO SEE INSIDE A HEAD.', Beatles' record company line, '1 SCAN = 9 DAYS' box, BRAIN STORY #13, TRUE CASE 1971, 'THE FIRST CT SCAN' at y 1400; bottom 20% free; no AI label; no Canva)."
+  "4_cover": "done banners/2026-12-01-CT-cover-9x16.jpg (Remotion Cover.tsx, kf1 background, 'NO WAY TO SEE INSIDE A HEAD.', Beatles' record company line, '1 SCAN = 9 DAYS' box, BRAIN STORY #13, TRUE CASE 1971, 'THE FIRST CT SCAN' at y 1400; bottom 20% free; no AI label; no Canva).",
+  "5_video": "done videos/2026-12-01-CT.mp4 (57.0 s, 1080x1920, -14.7 LUFS, no black/freeze, frames checked by eye). v4 Half 1 from Gemini keyframes kf1-7 as stills with push-ins + Remotion X-ray ring; Half 2 real photos (Hounsfield, prototype, Atkinson Morley). Source examples/brain-story-CT/src/Video.tsx. EMI gantry photo NOT used (patient's body visible).",
+  "5c_carousel_made": "done banners/2026-12-01-CT-carousel/s1-6.jpg (slides 1-3 = STEP 1 Gemini keyframes kf7/kf6/kf4, no new Nano Banana images). Facebook reel videos/2026-12-01-CT-slidereel.mp4 (16 s, -14 LUFS)."
  },
  "step1_done": true,
- "step1_note": "STEP 1 done. No Gemini clips (free plan, video locked). STEP 2: render v4-style Half 1 from kf1-7 stills + Remotion motion, Half 2 real photos; carousel slides 1-3 can reuse kf4/kf7/kf6."
+ "step1_note": "STEP 1 done. No Gemini clips (free plan, video locked). STEP 2: render v4-style Half 1 from kf1-7 stills + Remotion motion, Half 2 real photos; carousel slides 1-3 can reuse kf4/kf7/kf6.",
+ "step2_run": "STEP 2 run Mon 2026-11-30 21:07 Hebron (cloud). Built-in browser tools present at start (dropped later). Gemini clips: none (free plan, video locked; STEP 1 note)."
 }
