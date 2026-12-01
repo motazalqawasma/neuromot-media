@@ -1,3 +1,14 @@
+## 2026-12-01 10:10 review (CT 10:00 posts, built-in browser back)
+
+| App | 1 live | 2 cover | 3 like | 4 question comment | 5 pinned | 6 caption |
+|---|---|---|---|---|---|---|
+| Instagram reel DgZgBfeqgWN | ✅ vidIQ completed | ✅ cover first frame | ✅ | ✅ posted once | ❌ no pin option on web | ✅ |
+| Facebook reel 1867576708000650 | ✅ | ✅ cover first frame | ✅ (1) | ✅ posted as Motaz (page switch not offered in box) | - | ✅ |
+| TikTok carousel 7714242286724402453 | ✅ public, 6 slides | ✅ slide 1 | ✅ (1) | ✅ pasted once (no typing) | ❌ not tried (notification popups) | ✅ |
+| YouTube Short | scheduled 16:00 | thumbnail = cover (vidIQ) | - | - | - | - |
+
+No CAPTCHA. Live push sent 10:06.
+
 ## 2026-11-29 14:40 review (BOVIE 10:00 posts, catch-up run, no browser)
 
 | App | 1 live | 2 cover | 3 like | 4 question comment | 5 pinned | 6 caption |

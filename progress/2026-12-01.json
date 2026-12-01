@@ -70,10 +70,12 @@
   "5_published": "done (scheduled Mon 21:20): draft 1 postId 62b8f695-94aa-4c89-80a6-1c59ea409c79 at 10:00 = IG reel pub 03b906c9-4915-450c-8340-3c77d05ef78b, FB video pub 459aa1ee-98df-4af8-ab95-f974bebf0905, TikTok carousel (6 slides) pub bd71c7c3-39a3-47ac-9c0b-b1249a3a4491. Draft 2 postId 47cfbc28-6f46-4226-930f-f7fa595afe76 YouTube pub 242f1c10-8837-422a-98ba-796c8ab61fbe (public at 16:00, thumbnail = cover, category 27). vidIQ media: video b2f88f3b-460e-4712-8b43-3ac685014a82, reel e13db242-ca26-43b5-bcae-0283a68c0570, cover 4159bd2e-3ac4-4f78-aff9-d1e7de460054.",
   "5c_carousel": "done (scheduled 18:00): postId 93234add-29ad-4204-9c3e-612568d02ca8 = IG carousel pub 57386e74-180a-491e-8b62-dc7e9aa08dd6, FB slideshow reel pub 1f63708b-1c1b-4f6b-a9df-68980e13ab73, TikTok video pub ff5269fb-eef4-41b1-8623-d243ae9e62c2. vidIQ images s1-6: 065a9a0c, 954c41c3, 1d3133a1, 77809cb4, 3db3141e, 93206588.",
   "reminders": "done: send_later 10:05 trig_01EcjEji4KSzrv2w1q9LF4gC, 16:05 trig_01A4nZwziXhpC7rmDVxbpdrq, 18:05 trig_01Wk3xozXNU8WqVEVNML9TkJ",
-  "9_report_ready": "done ~21:21 push: ready report"
+  "9_report_ready": "done ~21:21 push: ready report",
+  "6_review_video": "done 10:10: vidIQ all completed; IG https://www.instagram.com/reel/DgZgBfeqgWN/ , FB https://www.facebook.com/reel/1867576708000650 , TikTok carousel https://www.tiktok.com/@motaz.alqawasma/photo/7714242286724402453 . Like + question comment done on all 3 (browser back); pin: IG no web option, TikTok not done."
  },
  "step1_done": true,
  "step1_note": "STEP 1 done. No Gemini clips (free plan, video locked). STEP 2: render v4-style Half 1 from kf1-7 stills + Remotion motion, Half 2 real photos; carousel slides 1-3 can reuse kf4/kf7/kf6.",
  "step2_run": "STEP 2 run Mon 2026-11-30 21:07 Hebron (cloud). Built-in browser tools present at start (dropped later). Gemini clips: none (free plan, video locked; STEP 1 note).",
- "reminders_set": true
+ "reminders_set": true,
+ "live_notified_1000": true
 }
