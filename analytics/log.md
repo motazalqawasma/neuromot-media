@@ -2,6 +2,18 @@
 
 One section per daily analysis. Newest at the top. Views are as seen at the time of the check.
 
+## 2026-12-01 (Tuesday 18:20 Hebron - CT scan day, Brain Story #13; IG reels tab read in the built-in browser, no vidIQ credits)
+
+| Reel (age) | IG plays |
+|---|---|
+| CT 57 s (~8 h, posted 10:00 on time) | 112 |
+| Bovie 55 s (2 days) | 299 |
+| Moniz 49 s (5 days) | 163 |
+| Dandy 50 s (7 days) | 121 |
+| Godlee 50 s (9 days) | 250 |
+
+CT start (112 at 8 h) is slower than Bovie (175 at 5.5 h) but better than Dandy (62 at 8 h). Facebook CT reel: 2 likes (1 from a viewer). 0 real viewer comments on IG, FB and YouTube again; 1 viewer comment on TikTok (Moniz carousel, "taken back for what", answered today). Instagram followers: 15. Watch time not read (vidIQ has 3 credits left until 7 Dec; insights cost 5). Like + question comment done on all apps today, YouTube comment pinned.
+
 ## 2026-11-29 (Sunday 14:40 Hebron - Bovie/Cushing 1926 day, Brain Story #12; vidIQ Instagram owner insights; catch-up run, no browser)
 
 | Reel (age) | IG plays | avg watch | skip rate | likes | saves | shares | comments |

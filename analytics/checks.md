@@ -1,3 +1,12 @@
+## 2026-12-01 18:20 review (CT carousel + YouTube)
+
+| App | live | like | question comment | answer under 10:00 question | pinned |
+|---|---|---|---|---|---|
+| Instagram carousel DgaXNW4CQCN (6 slides) | ✅ | ✅ | ✅ with answer | ✅ (reel) | no web pin |
+| Facebook slideshow reel 2367609407339001 | ✅ | ✅ | ✅ with answer | ✅ (reel) | - |
+| TikTok video 7714366512819096839 | ✅ | ✅ | ✅ with answer (pasted) | ✅ (carousel, Studio) | not done |
+| YouTube Short agIJyy1yy44 | ✅ | ✅ | ✅ | ✅ | ✅ pinned; Brain Stories ✅ (+Moniz, Bovie added) |
+
 ## 2026-12-01 10:10 review (CT 10:00 posts, built-in browser back)
 
 | App | 1 live | 2 cover | 3 like | 4 question comment | 5 pinned | 6 caption |

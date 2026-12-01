@@ -2,6 +2,20 @@
 
 After every published video, the run compares ALL past videos and carousels, names the 3 biggest weak points (views, hook, retention, likes, comments, followers), the mistake behind each, 1–3 fixes for the next video, and judges whether earlier fixes worked. Newest at the top.
 
+## 2026-12-01 (CT 1971, Brain Story #13; 18:20 review)
+
+**Verdict on fix from 2026-11-29** (series line, small "comment 1 or 2" bar at 20-25 s): TOO EARLY (CT 112 IG plays at 8 h; still 0 real comments; followers still 15).
+
+**Weak points**
+1. COMMENTS: 0 real viewer comments on the reel again (13th video), even with the question comment posted early today. Mistake: the question needs a reason to answer fast; "Beatles vs CT" may feel like a joke, not a choice people care about.
+2. VIEWS: 112 at 8 h vs Bovie 175 at 5.5 h. Likely mistake: 57 s (longest since Einstein) and the hook word "1971" before the twist; Bovie led with BLOOD + 1 DOLLAR.
+3. FOLLOWERS: still 15 on Instagram.
+
+**Fixes for Thu 2026-12-03 (MRI)**
+- Put the twist word on screen in second 1 (e.g. "5 HOURS" + "NO NOBEL"), not only the year.
+- Aim for 48-52 s (about 125-135 words).
+- Reply under the question comment with the answer within the first hour if the browser is there (shows a live conversation).
+
 ## 2026-11-29 (Bovie/Cushing 1926, Brain Story #12; 14:40 catch-up, IG numbers only)
 
 **Verdict on fix from 2026-11-24** (no question card before the end, picture change every ~2 s in the first 6 s, twist promised by second 3): WORKED (early sign). Moniz 8.2 s, Bovie 13.0 s watch vs Dandy 7.0 s; Bovie 175 plays in 5.5 h (best start since Godlee).
