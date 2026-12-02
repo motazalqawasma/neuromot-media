@@ -8,14 +8,26 @@
   "voice": "progress/2026-12-03-MRI-voice.mp3",
   "voice_take1": "progress/2026-12-03-MRI-voice-take1.mp3",
   "voice_take2": "progress/2026-12-03-MRI-voice-take2.mp3",
-  "words": "progress/2026-12-03-MRI-words.json"
+  "words": "progress/2026-12-03-MRI-words.json",
+  "keyframes": "examples/brain-story-MRI/ai/",
+  "keyframes_list": [
+   "kf1.jpg glass torso inside ring magnet, 1970s lab",
+   "kf2.jpg glass chest, hydrogen atoms lined up",
+   "kf3.jpg blue cells + one orange tumour cluster with signal waves",
+   "kf4.jpg homemade ring magnet + empty wooden stool",
+   "kf5.jpg copper-wire coil vest on a stand",
+   "kf6.jpg oscilloscope flat line (no signal)",
+   "kf7.jpg chest slice from ~100 glowing dots"
+  ],
+  "clips": []
  },
  "steps": {
   "0_skip_check": "done: no progress file for 2026-12-03 before this run; CT (12-01) all_done",
   "0b_plan": "done: PLAN.md (fix from 2026-12-01: twist word in second 1, 48-52 s, ~125-135 words), lessons.md, plans/2026-12-03.md read",
   "1_topic": "done (plan facts re-checked, 2+ sources except Minkoff/coil-size = Smithsonian, said as 'they thought')",
   "2_script": "done progress/2026-12-03-MRI-script.txt (136 words)",
-  "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow iSwWNfJKUBoRJoTbymuy, 2x834 credits), 52.2 s (take 2 = 51.8 s kept). Word times from ElevenLabs alignment (no Scribe needed). Clean pauses at each paragraph."
+  "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow iSwWNfJKUBoRJoTbymuy, 2x834 credits), 52.2 s (take 2 = 51.8 s kept). Word times from ElevenLabs alignment (no Scribe needed). Clean pauses at each paragraph.",
+  "gemini_keyframes": "done kf1-7, checked by eye (no people, no text)"
  },
  "step1_done": false,
  "all_done": false,
@@ -53,5 +65,6 @@
  "share_line": "Send this to the friend who never gets credit.",
  "series_line": "dropped from voice to fit 48-52 s; put 'Next: the next tool' on the end card in STEP 2",
  "retention_notes": "Twist (5 HOURS + NO NOBEL) in the first sentence, loop 'Wait for the reason' by ~5 s, paid off at the 2003 line. Joke 'Relatable.' after 'too big for the coil'. 136 words (CT 142 = 56 s) -> aim ~52 s.",
- "citation": "Damadian R. Tumor detection by nuclear magnetic resonance. Science. 1971;171(3976):1151-3. doi:10.1126/science.171.3976.1151. Story: Smithsonian Magazine 'The Indomitable MRI'; Nobel 2003: nobelprize.org."
+ "citation": "Damadian R. Tumor detection by nuclear magnetic resonance. Science. 1971;171(3976):1151-3. doi:10.1126/science.171.3976.1151. Story: Smithsonian Magazine 'The Indomitable MRI'; Nobel 2003: nobelprize.org.",
+ "gemini_chat": "https://gemini.google.com/app/21dc23cbe83086cd (Nano Banana, Portrait 9:16, 768x1376, no people, no text)"
 }
