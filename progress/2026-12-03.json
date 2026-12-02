@@ -20,7 +20,9 @@
    "kf7.jpg chest slice from ~100 glowing dots"
   ],
   "clips": [],
-  "photos": "photos/2026-12-03-MRI/ (+CREDITS.txt): damadian_2009, damadian_patent_drawing (+_magnet_crop), lauterbur_mri_crop, lauterbur_chalkboard_crop, mansfield_leipzig_2006 (small)"
+  "photos": "photos/2026-12-03-MRI/ (+CREDITS.txt): damadian_2009, damadian_patent_drawing (+_magnet_crop), lauterbur_mri_crop, lauterbur_chalkboard_crop, mansfield_leipzig_2006 (small)",
+  "cover": "banners/2026-12-03-MRI-cover-9x16.jpg",
+  "cover_src": "examples/brain-story-MRI/src/Cover.tsx (+CoverRoot.tsx; public/kf1.jpg; package.json same as CT)"
  },
  "steps": {
   "0_skip_check": "done: no progress file for 2026-12-03 before this run; CT (12-01) all_done",
@@ -29,9 +31,10 @@
   "2_script": "done progress/2026-12-03-MRI-script.txt (136 words)",
   "3_voice": "done take 1 of 2 (eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow iSwWNfJKUBoRJoTbymuy, 2x834 credits), 52.2 s (take 2 = 51.8 s kept). Word times from ElevenLabs alignment (no Scribe needed). Clean pauses at each paragraph.",
   "gemini_keyframes": "done kf1-7, checked by eye (no people, no text)",
-  "photos": "done photos/2026-12-03-MRI (5 real photos/drawings, all men, checked by eye, no blur needed; Lauterbur MRI slide cropped so the lying person is cut out). No free Indomitable photo on Commons. Wikimedia 429 -> Lauterbur + Mansfield copied via the built-in browser canvas."
+  "photos": "done photos/2026-12-03-MRI (5 real photos/drawings, all men, checked by eye, no blur needed; Lauterbur MRI slide cropped so the lying person is cut out). No free Indomitable photo on Commons. Wikimedia 429 -> Lauterbur + Mansfield copied via the built-in browser canvas.",
+  "4_cover": "done banners/2026-12-03-MRI-cover-9x16.jpg (Remotion Cover.tsx, kf1 background, '5 HOURS FOR ONE PICTURE.', 'never got the Nobel' line, red 'the builder NO NOBEL' box, BRAIN STORY #14, TRUE CASE 1977, 'THE FIRST BODY MRI' at y 1400; bottom 20% free; no AI label; no Canva use)."
  },
- "step1_done": false,
+ "step1_done": true,
  "all_done": false,
  "topic": "Raymond Damadian + Indomitable, the first full-body MRI scan (3 July 1977, on graduate student Larry Minkoff, almost 5 hours) + the 2003 Nobel that went to Lauterbur and Mansfield",
  "why_this_one": "Keeps the 'next tool' series (air -> dye -> knife -> CT -> MRI); everyone knows MRI; twist = 5 hours for one picture + the builder got no Nobel and bought newspaper ads; strong two-sided question.",
@@ -69,5 +72,6 @@
  "retention_notes": "Twist (5 HOURS + NO NOBEL) in the first sentence, loop 'Wait for the reason' by ~5 s, paid off at the 2003 line. Joke 'Relatable.' after 'too big for the coil'. 136 words (CT 142 = 56 s) -> aim ~52 s.",
  "citation": "Damadian R. Tumor detection by nuclear magnetic resonance. Science. 1971;171(3976):1151-3. doi:10.1126/science.171.3976.1151. Story: Smithsonian Magazine 'The Indomitable MRI'; Nobel 2003: nobelprize.org.",
  "gemini_chat": "https://gemini.google.com/app/21dc23cbe83086cd (Nano Banana, Portrait 9:16, 768x1376, no people, no text)",
- "gemini": "keyframes done kf1-7 (chat gemini.google.com/app/21dc23cbe83086cd). Clips NOT possible: checked again 2026-12-02, 'Create video' still shows 'Upgrade to create videos' (never buy). STEP 2: keyframes as stills with slow push-ins + Remotion motion."
+ "gemini": "keyframes done kf1-7 (chat gemini.google.com/app/21dc23cbe83086cd). Clips NOT possible: checked again 2026-12-02, 'Create video' still shows 'Upgrade to create videos' (never buy). STEP 2: keyframes as stills with slow push-ins + Remotion motion.",
+ "step1_note": "STEP 1 done (late run, Wed 19:22-~20:00 Hebron). No Gemini clips (free plan, video locked). STEP 2: Half 1 = kf1-7 stills with push-ins + Remotion motion, timed to progress/2026-12-03-MRI-words.json (Half 1 ends ~25 s at 'His student went in'); Half 2 = real photos (Damadian 2009, patent drawing, Lauterbur MRI + chalkboard, Mansfield small), '1 or 2' bar at 20-25 s, full question card only at the end; end card adds 'Next: the next tool' series line (dropped from voice for length). Carousel slides 1-3 can reuse kf1/kf4/kf7."
 }
