@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-03",
+ "run": "STEP 1 run, scheduled Tue 2026-12-01 21:06 Hebron, actually started Wed 2026-12-02 19:22 Hebron (late fire). Built-in browser tools present at start. VIDEO_DATE = 2026-12-03 (Thu). plans/2026-12-03.md exists (MRI, Indomitable 1977).",
+ "format": "BRAIN STORY #14 (v4 standard)",
+ "files": {"plan": "plans/2026-12-03.md"},
+ "steps": {
+  "0_skip_check": "done: no progress file for 2026-12-03 before this run; CT (12-01) all_done",
+  "0b_plan": "done: PLAN.md (fix from 2026-12-01: twist word in second 1, 48-52 s, ~125-135 words), lessons.md, plans/2026-12-03.md read"
+ },
+ "step1_done": false,
+ "all_done": false
+}
