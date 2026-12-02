@@ -2,11 +2,51 @@
  "date": "2026-12-03",
  "run": "STEP 1 run, scheduled Tue 2026-12-01 21:06 Hebron, actually started Wed 2026-12-02 19:22 Hebron (late fire). Built-in browser tools present at start. VIDEO_DATE = 2026-12-03 (Thu). plans/2026-12-03.md exists (MRI, Indomitable 1977).",
  "format": "BRAIN STORY #14 (v4 standard)",
- "files": {"plan": "plans/2026-12-03.md"},
+ "files": {
+  "plan": "plans/2026-12-03.md",
+  "script": "progress/2026-12-03-MRI-script.txt"
+ },
  "steps": {
   "0_skip_check": "done: no progress file for 2026-12-03 before this run; CT (12-01) all_done",
-  "0b_plan": "done: PLAN.md (fix from 2026-12-01: twist word in second 1, 48-52 s, ~125-135 words), lessons.md, plans/2026-12-03.md read"
+  "0b_plan": "done: PLAN.md (fix from 2026-12-01: twist word in second 1, 48-52 s, ~125-135 words), lessons.md, plans/2026-12-03.md read",
+  "1_topic": "done (plan facts re-checked, 2+ sources except Minkoff/coil-size = Smithsonian, said as 'they thought')",
+  "2_script": "done progress/2026-12-03-MRI-script.txt (136 words)"
  },
  "step1_done": false,
- "all_done": false
+ "all_done": false,
+ "topic": "Raymond Damadian + Indomitable, the first full-body MRI scan (3 July 1977, on graduate student Larry Minkoff, almost 5 hours) + the 2003 Nobel that went to Lauterbur and Mansfield",
+ "why_this_one": "Keeps the 'next tool' series (air -> dye -> knife -> CT -> MRI); everyone knows MRI; twist = 5 hours for one picture + the builder got no Nobel and bought newspaper ads; strong two-sided question.",
+ "facts": [
+  "3 July 1977: Indomitable made the first human (full-body) scan, nearly 5 hours after the test began - Smithsonian Magazine 'The Indomitable MRI' + Wikipedia Raymond Damadian ('almost five hours'). Mansfield's team imaged a finger about a year earlier (Wikipedia), so we say 'first full-body MRI', never 'first MRI ever'.",
+  "Damadian went in first (11 May 1977 test): no signal; the team thought he was too big for the coil; graduate student Larry Minkoff went in - Smithsonian (Minkoff as subject also Wikipedia: 'scan of Larry Minkoff's thorax').",
+  "Image = his chest (thorax), 106 data points - Smithsonian + Wikipedia.",
+  "1971 (Science, March 1971): tumours have much longer NMR relaxation times than normal tissue - Smithsonian + Wikipedia. Later found too variable for diagnosis (Wikipedia) - script says only 'longer signal', no diagnosis claim.",
+  "Name Indomitable 'to capture the spirit of their struggle' - Wikipedia. Homemade magnet: Smithsonian. Cardboard/copper coil = Smithsonian only, so NOT in the script.",
+  "2003 Nobel Prize in Physiology or Medicine: Paul Lauterbur + Peter Mansfield, not Damadian - CBS News + AuntMinnie + Wikipedia.",
+  "Full-page ads (NYT twice, Washington Post, LA Times, Dagens Nyheter) 'The Shameful Wrong That Must Be Righted', by The Friends of Raymond Damadian, paid by his company Fonar - Wikipedia + AuntMinnie + CBS (Damadian said his company paid).",
+  "Indomitable: Smithsonian (National Museum of American History), on loan to the National Inventors Hall of Fame, Akron, Ohio - Smithsonian + Wikipedia."
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/science-nature/the-indomitable-mri-29126670/",
+  "https://en.wikipedia.org/wiki/Raymond_Damadian",
+  "https://www.auntminnie.com/clinical-news/mri/article/15566264/fonar-nyt-ad-decries-shameful-wrong-in-mri-nobel-award",
+  "https://www.cbsnews.com/news/nobel-loser-doth-protest-a-lot/"
+ ],
+ "hooks": [
+  "The first full-body MRI took almost 5 HOURS... and the man who built it never got the NOBEL. (picked; on screen at 0-1 s: '5 HOURS' + 'NO NOBEL', fix from 2026-12-01)",
+  "He was too big for his own machine. So his student went in.",
+  "The CT took 9 days. The MRI? 5 hours... in a homemade magnet."
+ ],
+ "question_candidates": [
+  "Who deserves it more: 1 = the FIRST idea, 2 = the one who made it WORK? (picked: splits ~50/50, 1-second answer from own life, tied to the Nobel fight, no illness)",
+  "Bigger invention: 1 = CT, fast; 2 = MRI, slow but sharper? (backup, needs some knowledge)",
+  "Would you lie in a magnet 5 hours for science? (rejected: almost everyone says no; imagining own body)"
+ ],
+ "question": "Who deserves the credit more: 1 = the FIRST idea, 2 = the one who made it WORK?",
+ "first_comment": "Who deserves the credit more: 1 = the first idea, 2 = the one who made it work? I'll post my own answer with the reason tonight.",
+ "save_line": "Save that word: Indomitable.",
+ "share_line": "Send this to the friend who never gets credit.",
+ "series_line": "dropped from voice to fit 48-52 s; put 'Next: the next tool' on the end card in STEP 2",
+ "retention_notes": "Twist (5 HOURS + NO NOBEL) in the first sentence, loop 'Wait for the reason' by ~5 s, paid off at the 2003 line. Joke 'Relatable.' after 'too big for the coil'. 136 words (CT 142 = 56 s) -> aim ~52 s.",
+ "citation": "Damadian R. Tumor detection by nuclear magnetic resonance. Science. 1971;171(3976):1151-3. doi:10.1126/science.171.3976.1151. Story: Smithsonian Magazine 'The Indomitable MRI'; Nobel 2003: nobelprize.org."
 }
