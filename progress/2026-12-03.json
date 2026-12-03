@@ -40,7 +40,8 @@
   "reminders": "done: send_later 10:05 trig_011HWBT94EQzDCn4BWLF3Ptw, 16:05 trig_01FAsoYR3yAY4Qc55L8nNt95, 18:05 trig_01K4Szmdpp36eaoFT4u4egyg",
   "report_ready": "done (Thu 09:09 Hebron)",
   "6_review_video": "done 10:08: IG/FB/TikTok carousel live, liked, question comment once each (analytics/checks.md)",
-  "next_plan": "done plans/2026-12-06.md (Brain Story #15 Gamma Knife, Leksell 1967-68; first adult craniopharyngioma patient still alive at 76, Neurosurgery 2024)"
+  "next_plan": "done plans/2026-12-06.md (Brain Story #15 Gamma Knife, Leksell 1967-68; first adult craniopharyngioma patient still alive at 76, Neurosurgery 2024)",
+  "6_review_youtube": "PARTLY 16:06: vidIQ status completed (public at 16:00, thumbnail = cover via vidIQ). Built-in browser NOT reachable at 16:06 (desktop app offline): like, question comment + pin, Brain Stories playlist NOT done yet -> do at 18:05 if the browser is back. vidIQ credits: 3 left (renews 7 Dec), so no paid vidIQ checks/replies."
  },
  "step1_done": true,
  "all_done": false,
@@ -83,12 +84,13 @@
  "gemini": "keyframes done kf1-7 (chat gemini.google.com/app/21dc23cbe83086cd). Clips NOT possible: checked again 2026-12-02, 'Create video' still shows 'Upgrade to create videos' (never buy). STEP 2: keyframes as stills with slow push-ins + Remotion motion.",
  "step1_note": "STEP 1 done (late run, Wed 19:22-~20:00 Hebron). No Gemini clips (free plan, video locked). STEP 2: Half 1 = kf1-7 stills with push-ins + Remotion motion, timed to progress/2026-12-03-MRI-words.json (Half 1 ends ~25 s at 'His student went in'); Half 2 = real photos (Damadian 2009, patent drawing, Lauterbur MRI + chalkboard, Mansfield small), '1 or 2' bar at 20-25 s, full question card only at the end; end card adds 'Next: the next tool' series line (dropped from voice for length). Carousel slides 1-3 can reuse kf1/kf4/kf7. Render tip: the headless shell is now /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell (the -1194 path in the task file is gone).",
  "step2_run": "STEP 2 run scheduled Wed 21:06 Hebron, actually started Thu 2026-12-03 08:52 Hebron (late fire, video day). Rendering now; aim: video 10:00 IG+FB.",
- "youtube_url": "https://www.youtube.com/shorts/JmBGCna5Mvo (private until 16:00)",
+ "youtube_url": "https://www.youtube.com/shorts/JmBGCna5Mvo",
  "reminders_set": true,
  "live_notified_1000": true,
  "urls_1000": {
   "instagram": "https://www.instagram.com/reel/Dgepnf0CQYH/",
   "facebook": "https://www.facebook.com/reel/1207001914988161",
   "tiktok_carousel": "https://www.tiktok.com/@motaz.alqawasma/photo/7714984728171957525"
- }
+ },
+ "live_notified_yt": true
 }
