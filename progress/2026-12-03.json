@@ -38,7 +38,8 @@
   "5_published": "done (scheduled Thu 09:10): draft 1 postId de4eec94-f3d0-49a5-95e5-79df6f1a54dc at 10:00 = IG reel pub a13ac340-c41f-4588-a6d5-20356779cfbd, FB video pub 1f4d02f0-3b99-494d-9f3f-7a579679cb87, TikTok carousel (6 slides) pub cbc56d8e-5006-47eb-b1b6-ab9ec22993dd. Draft 2 postId 45463e1e-cad7-49ea-8277-4d022e9e6427 YouTube pub 6fec0b6c-beeb-4926-bf29-4697bc86f52f (uploads private, public at 16:00, thumbnail = cover, category 27). vidIQ media: video dc0cdcf6-f6e5-4758-9eff-0b82f718034c, cover 12f96365-c9a8-4b48-bad6-11f821c2609f.",
   "5c_carousel": "done (scheduled 18:00): postId 81e212e7-1956-4dad-8e31-82975b8e36e9 = IG carousel pub de6bf13e-3064-461e-bdd8-f68194c8853f, FB slideshow reel pub b87dd882-8a7a-4b80-a100-b653c4333208 (videos/2026-12-03-MRI-slidereel.mp4, 16 s, vidIQ c3773a14-80ce-4623-bfbb-efcad12549e2), TikTok video pub 9c7a8db4-a3cd-4f32-b22b-b52a6ee20e05.",
   "reminders": "done: send_later 10:05 trig_011HWBT94EQzDCn4BWLF3Ptw, 16:05 trig_01FAsoYR3yAY4Qc55L8nNt95, 18:05 trig_01K4Szmdpp36eaoFT4u4egyg",
-  "report_ready": "done (Thu 09:09 Hebron)"
+  "report_ready": "done (Thu 09:09 Hebron)",
+  "6_review_video": "done 10:08: IG/FB/TikTok carousel live, liked, question comment once each (analytics/checks.md)"
  },
  "step1_done": true,
  "all_done": false,

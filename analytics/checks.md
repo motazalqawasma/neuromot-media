@@ -1,3 +1,14 @@
+## 2026-12-03 10:08 review (MRI 10:00 posts)
+
+| App | 1 live | 2 cover | 3 like | 4 question comment | 5 pinned | 6 caption |
+|---|---|---|---|---|---|---|
+| Instagram reel Dgepnf0CQYH | ✅ vidIQ completed | ✅ cover first frame | ✅ | ✅ posted once | ❌ no pin option on web | ✅ |
+| Facebook reel 1207001914988161 | ✅ | ✅ cover first frame | ✅ (1) | ✅ posted once as Motaz | - | ✅ |
+| TikTok carousel 7714984728171957525 | ✅ 6 slides | ✅ slide 1 | ✅ (1) | ✅ pasted once (no typing) | not tried | ✅ |
+| YouTube Short JmBGCna5Mvo | scheduled 16:00 | thumbnail = cover (vidIQ) | - | - | - | - |
+
+No CAPTCHA. Live push sent 10:06.
+
 ## 2026-12-01 18:20 review (CT carousel + YouTube)
 
 | App | live | like | question comment | answer under 10:00 question | pinned |
