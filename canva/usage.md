@@ -5,3 +5,4 @@ Monthly cap for planned use: 15. The last 5 are kept for redoing a failed cover.
 
 | date | what | uses this month |
 |---|---|---|
+| 2026-12-03 | Brain Story #15 Bauby cover (create-design, Your Story) | 1 |
