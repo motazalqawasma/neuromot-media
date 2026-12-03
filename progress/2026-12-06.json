@@ -9,7 +9,8 @@
   "voice_take2": "progress/2026-12-06-BAUBY-voice-take2.mp3",
   "cover": "Canva design DAHcrLt9GFw (https://canva.link/75n9hfynrvsi8eh), approved by Motaz 2026-12-03; code cover banners/2026-12-06-BAUBY-cover-9x16.jpg is only a backup",
   "cover_src": "examples/brain-story-BAUBY/src/Cover.tsx (+CoverRoot.tsx)",
-  "voice": "progress/2026-12-06-BAUBY-voice.mp3"
+  "voice": "progress/2026-12-06-BAUBY-voice.mp3",
+  "plan": "plans/2026-12-06.md"
  },
  "steps": {
   "1_topic": "done: facts given and verified by Motaz; Laureys 2005 PMID 16186044, Leon-Carrion 2002 PMID 12119076 confirmed on PubMed",
