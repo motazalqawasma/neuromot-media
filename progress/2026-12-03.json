@@ -41,7 +41,11 @@
   "report_ready": "done (Thu 09:09 Hebron)",
   "6_review_video": "done 10:08: IG/FB/TikTok carousel live, liked, question comment once each (analytics/checks.md)",
   "next_plan": "done plans/2026-12-06.md (Brain Story #15 Gamma Knife, Leksell 1967-68; first adult craniopharyngioma patient still alive at 76, Neurosurgery 2024)",
-  "6_review_youtube": "PARTLY 16:06: vidIQ status completed (public at 16:00, thumbnail = cover via vidIQ). Built-in browser NOT reachable at 16:06 (desktop app offline): like, question comment + pin, Brain Stories playlist NOT done yet -> do at 18:05 if the browser is back. vidIQ credits: 3 left (renews 7 Dec), so no paid vidIQ checks/replies."
+  "6_review_youtube": "PARTLY 16:06: vidIQ status completed (public at 16:00, thumbnail = cover via vidIQ). Built-in browser NOT reachable at 16:06 (desktop app offline): like, question comment + pin, Brain Stories playlist NOT done yet -> do at 18:05 if the browser is back. vidIQ credits: 3 left (renews 7 Dec), so no paid vidIQ checks/replies.",
+  "6_review_carousel": "PARTLY 18:06: all 3 live (vidIQ completed), live push sent. Browser offline: likes, question comments, answer replies, TikTok music check NOT done.",
+  "7_replies": "NOT done: browser offline, vidIQ 3 credits (YouTube replies cost 1 each but comments list costs 5)",
+  "8_analysis": "done analytics/log.md + lessons.md + PLAN.md fix from 2026-12-03 (Metricool IG numbers)",
+  "9_report": "done 18:10"
  },
  "step1_done": true,
  "all_done": false,
@@ -92,5 +96,17 @@
   "facebook": "https://www.facebook.com/reel/1207001914988161",
   "tiktok_carousel": "https://www.tiktok.com/@motaz.alqawasma/photo/7714984728171957525"
  },
- "live_notified_yt": true
+ "live_notified_yt": true,
+ "live_notified_1800": true,
+ "urls_1800": {
+  "instagram_carousel": "https://www.instagram.com/p/DgfgxhAlu4P/",
+  "facebook_reel": "https://www.facebook.com/reel/999474349511565",
+  "tiktok_video": "https://www.tiktok.com/@motaz.alqawasma/video/7715108647939902721"
+ },
+ "pending_browser": [
+  "YouTube JmBGCna5Mvo: like, question comment + pin, add to Brain Stories playlist",
+  "IG carousel DgfgxhAlu4P, FB reel 999474349511565, TikTok video 7715108647939902721: like + question comment",
+  "Answer under the 10:00 question comments (Motaz's answer + one fact)",
+  "Replies to viewer comments"
+ ]
 }

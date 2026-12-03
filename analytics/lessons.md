@@ -2,6 +2,20 @@
 
 After every published video, the run compares ALL past videos and carousels, names the 3 biggest weak points (views, hook, retention, likes, comments, followers), the mistake behind each, 1–3 fixes for the next video, and judges whether earlier fixes worked. Newest at the top.
 
+## 2026-12-03 (MRI 1977, Brain Story #14; 18:10 review, browser offline)
+
+**Verdict on fix from 2026-12-01** (twist word in second 1, 48-52 s, answer under our question within the first hour): TOO EARLY. Twist word done ("5 HOURS" + "NO NOBEL" at 0-5 s); length 52.7 s (a bit over); the answer under our comment was NOT done (browser offline).
+
+**Weak points**
+1. WATCH TIME: CT 7.9 s IG avg vs Bovie 13.4 s. Mistake: CT opened on a year ("1971") and long setup; Bovie opened on a concrete thing + absurd number.
+2. VIEWS: CT 118 plays at 2 days vs Bovie 300. Same cause as 1 (Instagram pushes reels people watch longer).
+3. COMMENTS + REVIEWS: still 0 real viewer comments; today the like/comment/pin steps after 10:10 failed because the desktop app was closed.
+
+**Fixes for Sun 2026-12-06 (Gamma Knife)**
+- In the first 3 s show a concrete absurd fact next to the twist (e.g. "built by a SHIP-PROPELLER factory" / "NO CUT"), not a year.
+- Hard cap 50 s (about 125 words).
+- Ask Motaz to keep the Claude desktop app open on video days from 10:00 to 18:30 (all reviews need the built-in browser).
+
 ## 2026-12-01 (CT 1971, Brain Story #13; 18:20 review)
 
 **Verdict on fix from 2026-11-29** (series line, small "comment 1 or 2" bar at 20-25 s): TOO EARLY (CT 112 IG plays at 8 h; still 0 real comments; followers still 15).

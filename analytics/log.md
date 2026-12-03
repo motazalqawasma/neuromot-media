@@ -2,6 +2,17 @@
 
 One section per daily analysis. Newest at the top. Views are as seen at the time of the check.
 
+## 2026-12-03 (Thursday 18:10 Hebron - MRI day, Brain Story #14; Metricool IG reels, no browser, vidIQ 3 credits)
+
+| Reel (age) | IG plays | reach | likes | comments | avg watch |
+|---|---|---|---|---|---|
+| MRI 52.7 s (~8 h) | not in Metricool yet | - | 1 (ours) | 1 (ours) | - |
+| CT 57 s (2 days) | 118 | 101 | 2 | 2 (ours) | 7.9 s |
+| Bovie 55 s (4 days) | 300 | 261 | 3 | 0 | 13.4 s |
+| Moniz 49 s (7 days) | 164 | 145 | 2 | 0 | 8.4 s |
+
+CT stalled at 118 plays (Bovie 300). Bovie is still the best of the last 5 (concrete object + absurd number in the hook: BLOOD + 1 DOLLAR). The built-in browser went offline after 10:10, so the YouTube like/pinned question/playlist, the carousel likes/comments and the read of TikTok/FB/YouTube numbers were not done. 0 real viewer comments seen at 10:10.
+
 ## 2026-12-01 (Tuesday 18:20 Hebron - CT scan day, Brain Story #13; IG reels tab read in the built-in browser, no vidIQ credits)
 
 | Reel (age) | IG plays |

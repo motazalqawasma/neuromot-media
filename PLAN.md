@@ -13,6 +13,7 @@ Last updated: 2026-12-01 (CT: IG 112 plays at 8 h, slower than Bovie; fix from 2
 - Never use "<" or ">" in YouTube titles or descriptions.
 
 ## Current plan (change these when the data says so)
+- Fix from 2026-12-03: first 3 s = twist + one concrete absurd fact (object/number), never a year alone; hard cap 50 s (~125 words); desktop app must be open 10:00-18:30 on video days for the reviews.
 - Fix from 2026-12-01: twist word on screen in second 1 (not only the year); keep the voice at 48-52 s (about 125-135 words); answer under our own question comment within the first hour when the browser is there.
 - Fix from 2026-11-29: keep the fast picture change in 0-6 s (v3 Remotion graphics worked as well as Gemini: Bovie 13.0 s IG watch); add a spoken series line near the end ("Next Tuesday: the next tool that changed brain surgery. Follow so you do not miss it."); small top bar "Comment 1 or 2" at 20-25 s.
 - Fix from 2026-11-22: no full-screen 1/2 question card in seconds 8-13 (where every reel loses viewers); the zoom keeps moving 0-20 s, the question is a small top bar early and the full card at the end. Open a loop by second 3.
