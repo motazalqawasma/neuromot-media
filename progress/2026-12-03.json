@@ -33,7 +33,8 @@
   "gemini_keyframes": "done kf1-7, checked by eye (no people, no text)",
   "photos": "done photos/2026-12-03-MRI (5 real photos/drawings, all men, checked by eye, no blur needed; Lauterbur MRI slide cropped so the lying person is cut out). No free Indomitable photo on Commons. Wikimedia 429 -> Lauterbur + Mansfield copied via the built-in browser canvas.",
   "4_cover": "done banners/2026-12-03-MRI-cover-9x16.jpg (Remotion Cover.tsx, kf1 background, '5 HOURS FOR ONE PICTURE.', 'never got the Nobel' line, red 'the builder NO NOBEL' box, BRAIN STORY #14, TRUE CASE 1977, 'THE FIRST BODY MRI' at y 1400; bottom 20% free; no AI label; no Canva use).",
-  "5c_carousel_made": "done banners/2026-12-03-MRI-carousel/s1-6.jpg (slides 1-3 = STEP 1 Gemini keyframes kf1/kf4/kf7, no new Nano Banana images: late run). vidIQ images s1-6: 31a8fc91-4104-41e2-851a-28bfaa8342b6, 0fb00541-49e8-448c-be23-cd5f47537c13, 1d487fe8-bea7-4ded-ab0a-e349fc9a2bd3, 855c9d9b-2d89-4d7b-88f2-1a16350d7156, 44593cc1-2e0d-491e-9fb6-c77ec5c66c2e, 49a10d24-8128-4270-be37-e4cdbc5098c1. cover image 12f96365-c9a8-4b48-bad6-11f821c2609f"
+  "5c_carousel_made": "done banners/2026-12-03-MRI-carousel/s1-6.jpg (slides 1-3 = STEP 1 Gemini keyframes kf1/kf4/kf7, no new Nano Banana images: late run). vidIQ images s1-6: 31a8fc91-4104-41e2-851a-28bfaa8342b6, 0fb00541-49e8-448c-be23-cd5f47537c13, 1d487fe8-bea7-4ded-ab0a-e349fc9a2bd3, 855c9d9b-2d89-4d7b-88f2-1a16350d7156, 44593cc1-2e0d-491e-9fb6-c77ec5c66c2e, 49a10d24-8128-4270-be37-e4cdbc5098c1. cover image 12f96365-c9a8-4b48-bad6-11f821c2609f",
+  "5_video": "done videos/2026-12-03-MRI.mp4 (52.7 s, 1080x1920, -14.4 LUFS two-pass, no black/freeze, frames checked by eye). v4 Half 1 = Gemini keyframes kf1-7 as stills with push-ins (Gemini video still locked); Half 2 real photos (Damadian 2009, patent drawing, Lauterbur chalkboard, Mansfield). Source examples/brain-story-MRI/src/Video.tsx."
  },
  "step1_done": true,
  "all_done": false,
