@@ -10,14 +10,25 @@
   "cover": "Canva design DAHcrLt9GFw (https://canva.link/75n9hfynrvsi8eh), approved by Motaz 2026-12-03; code cover banners/2026-12-06-BAUBY-cover-9x16.jpg is only a backup",
   "cover_src": "examples/brain-story-BAUBY/src/Cover.tsx (+CoverRoot.tsx)",
   "voice": "progress/2026-12-06-BAUBY-voice.mp3",
-  "plan": "plans/2026-12-06.md"
+  "plan": "plans/2026-12-06.md",
+  "keyframes": "examples/brain-story-BAUBY/ai/",
+  "keyframes_list": [
+   "kf1.jpg glass head from behind (no face), brain + brainstem glow",
+   "kf2.jpg side view brainstem, pons glows blue, small dark spot with red rim on front",
+   "kf3.jpg pons slice: front half dark/red, back half alive blue",
+   "kf4.jpg empty 1990s hospital room, gray winter sea in window (Berck mood)",
+   "kf5.jpg macro of a man's left eye, half open",
+   "kf6.jpg blank white board on bedside table (letters E S A R I N T U L added in Remotion in STEP 2)",
+   "kf7.jpg brass diving helmet on sea floor, white butterfly rising"
+  ],
+  "clips": []
  },
  "steps": {
   "1_topic": "done: facts given and verified by Motaz; Laureys 2005 PMID 16186044, Leon-Carrion 2002 PMID 12119076 confirmed on PubMed",
   "2_script": "done v1 (145 words), approved by Motaz",
   "3_voice": "done take 2 = 58.9 s (kept: fewer long pauses than take 1, 60.6 s). Motaz chose v1 over a shorter re-voice. eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow foINhhhK0qXPmq3ekLpL, 2x912 credits.",
   "4_cover": "done Canva DAHcrLt9GFw, 1080x1920, approved ('Damn this is beautiful'); full stop added after ONE EYELID (edit, no AI use); letters ESARINTUL kept as Canva set them (already letter-spaced). Carousel slide 1 reuses this design. Canva AI uses Dec: 1.",
-  "gemini_keyframes": "not started (pons zoom, Berck room, letter board with hand only, blinking eye)",
+  "gemini_keyframes": "done kf1-7, checked by eye (no people, no women, no text). Clips NOT possible: 'Create video' still locked (padlock, free plan) on 2026-12-04 night; never buy. STEP 2: keyframes as stills with slow push-ins + Remotion motion.",
   "photos": "not started (only out-of-copyright material: Berck-sur-Mer place photos from Commons if free)",
   "5_video": "not started",
   "5c_carousel": "not started"
@@ -28,5 +39,7 @@
   "video": "10:00",
   "youtube_short": "16:00",
   "carousel": "18:00"
- }
+ },
+ "gemini_chat": "https://gemini.google.com/app/eed7fd42ae10f937 (Nano Banana, 768x1376, also in page localStorage baubykf1-7)",
+ "run_step1": "STEP 1 run scheduled Fri 2026-12-04 21:06 Hebron, started 23:57 Hebron (late fire). Built-in browser present. Topic/script/voice/cover already done by Motaz's 12-03 session, reused."
 }
