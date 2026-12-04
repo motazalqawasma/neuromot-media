@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "run": "Manual request from Motaz, Thu 2026-12-03 14:20 Hebron. Story chosen by Motaz (replaces plans/2026-12-06.md Gamma Knife, which moves to a later date). Posting time asked: video 12:00, carousel 18:00. Motaz 14:29: posting times as usual (video 10:00 IG/FB/TikTok, YouTube Short 16:00, carousel 18:00); voice v1; small cover fixes left to Claude.",
+ "run": "Manual request from Motaz, Thu 2026-12-03 14:20 Hebron. Story chosen by Motaz (replaces plans/2026-12-06.md Gamma Knife, which moves to a later date). Posting time asked: video 12:00, carousel 18:00. Motaz 14:29: posting times as usual (video 10:00 IG/FB/TikTok, YouTube Short 16:00, carousel 18:00); voice v1; small cover fixes left to Claude. | MOVED to Sat 2026-12-05 by Motaz (00:01 Hebron): he wants the video live before his LinkedIn post (Sat 16:00) to pin its link there. See progress/2026-12-05.json. Nothing to do on 2026-12-06 for Bauby. | MOVED to Sat 2026-12-05 by Motaz (Sat 00:01 Hebron): he wants the video live before his LinkedIn post (Sat 16:00) to pin its link. Built and scheduled in a manual session, see progress/2026-12-05.json. STEP 2 must NOT build a Sunday Bauby video.",
  "format": "BRAIN STORY #15 (v4 standard)",
  "topic": "Jean-Dominique Bauby and locked-in syndrome (stroke Dec 8 1995; The Diving Bell and the Butterfly; died Mar 9 1997). Same story as LinkedIn post Sat Dec 5 16:00.",
  "files": {
@@ -10,38 +10,24 @@
   "cover": "Canva design DAHcrLt9GFw (https://canva.link/75n9hfynrvsi8eh), approved by Motaz 2026-12-03; code cover banners/2026-12-06-BAUBY-cover-9x16.jpg is only a backup",
   "cover_src": "examples/brain-story-BAUBY/src/Cover.tsx (+CoverRoot.tsx)",
   "voice": "progress/2026-12-06-BAUBY-voice.mp3",
-  "plan": "plans/2026-12-06.md",
-  "keyframes": "examples/brain-story-BAUBY/ai/",
-  "keyframes_list": [
-   "kf1.jpg glass head from behind (no face), brain + brainstem glow",
-   "kf2.jpg side view brainstem, pons glows blue, small dark spot with red rim on front",
-   "kf3.jpg pons slice: front half dark/red, back half alive blue",
-   "kf4.jpg empty 1990s hospital room, gray winter sea in window (Berck mood)",
-   "kf5.jpg macro of a man's left eye, half open",
-   "kf6.jpg blank white board on bedside table (letters E S A R I N T U L added in Remotion in STEP 2)",
-   "kf7.jpg brass diving helmet on sea floor, white butterfly rising"
-  ],
-  "clips": [],
-  "photos": "photos/2026-12-06-BAUBY/ (+CREDITS.txt): hopital_modern.jpg (CC BY-SA 4.0), hopital_1900_crop.jpg (PD postcard, women cropped out + tiny figures blurred), gray701_pons.jpg (Gray 1918, PD)"
+  "plan": "plans/2026-12-06.md"
  },
  "steps": {
   "1_topic": "done: facts given and verified by Motaz; Laureys 2005 PMID 16186044, Leon-Carrion 2002 PMID 12119076 confirmed on PubMed",
   "2_script": "done v1 (145 words), approved by Motaz",
   "3_voice": "done take 2 = 58.9 s (kept: fewer long pauses than take 1, 60.6 s). Motaz chose v1 over a shorter re-voice. eleven_v4, MY VOICE qEQg0lkJlnVX0nBkV1vj, flow foINhhhK0qXPmq3ekLpL, 2x912 credits.",
   "4_cover": "done Canva DAHcrLt9GFw, 1080x1920, approved ('Damn this is beautiful'); full stop added after ONE EYELID (edit, no AI use); letters ESARINTUL kept as Canva set them (already letter-spaced). Carousel slide 1 reuses this design. Canva AI uses Dec: 1.",
-  "gemini_keyframes": "done kf1-7, checked by eye (no people, no women, no text). Clips NOT possible: 'Create video' still locked (padlock, free plan) on 2026-12-04 night; never buy. STEP 2: keyframes as stills with slow push-ins + Remotion motion.",
-  "photos": "done 3 real images, checked by eye; Commons API 429 from workspace, copied via built-in browser canvas",
-  "5_video": "not started",
-  "5c_carousel": "not started"
+  "gemini_keyframes": "not started (pons zoom, Berck room, letter board with hand only, blinking eye)",
+  "photos": "not started (only out-of-copyright material: Berck-sur-Mer place photos from Commons if free)",
+  "5_video": "done on 2026-12-05 instead (videos/2026-12-05-BAUBY.mp4), see progress/2026-12-05.json",
+  "5c_carousel": "done on 2026-12-05 instead, see progress/2026-12-05.json"
  },
- "step1_done": true,
- "all_done": false,
+ "step1_done": false,
+ "all_done": true,
  "posting_times": {
   "video": "10:00",
   "youtube_short": "16:00",
   "carousel": "18:00"
  },
- "gemini_chat": "https://gemini.google.com/app/eed7fd42ae10f937 (Nano Banana, 768x1376, also in page localStorage baubykf1-7)",
- "run_step1": "STEP 1 run scheduled Fri 2026-12-04 21:06 Hebron, started 23:57 Hebron (late fire). Built-in browser present. Topic/script/voice/cover already done by Motaz's 12-03 session, reused.",
- "step1_note": "STEP 1 done (late run, Fri 23:57 Hebron -> Sat ~00:45). No Gemini clips (Create video locked). STEP 2: Half 1 = kf1-7 stills with slow push-ins + Remotion motion over the first ~20-25 s of take 2; kf6 blank board gets the letters E S A R I N T U L in Remotion (letter highlighted at each blink); Half 2 = Berck photos (1900 postcard, modern), Gray 701 pons with the front (corticospinal) part highlighted red, paper card Laureys 2005 (55%/23%), Dr. Mot question, end on look up / look down / blink twice. Cover = Canva DAHcrLt9GFw (export it in STEP 2). Plan says: show Motaz the finished video before publishing."
+ "moved_to": "2026-12-05"
 }

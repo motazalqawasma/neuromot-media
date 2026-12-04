@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-05",
+ "format": "BRAIN STORY #15 (v4 standard, stills version)",
+ "topic": "Jean-Dominique Bauby and locked-in syndrome (moved from 2026-12-06)",
+ "run": "Manual request from Motaz, Sat 2026-12-05 00:01 Hebron: make it now, post Saturday before his LinkedIn post (16:00), pin the YouTube link there. Motaz 00:08: approved everything, schedule without review. Gemini Pro video allowance used up, so no clips: Gemini keyframes as stills with camera moves (like MRI 12-03).",
+ "posting_times": {
+  "video_ig_fb": "10:00",
+  "youtube_short": "14:00",
+  "tiktok_carousel": "10:00",
+  "carousel_ig_fb_reel_tiktok_video": "18:00"
+ },
+ "files": {
+  "video": "videos/2026-12-05-BAUBY.mp4",
+  "slidereel": "videos/2026-12-05-BAUBY-slidereel.mp4",
+  "cover": "banners/2026-12-05-BAUBY-cover-9x16.jpg (code cover; the Canva cover DAHcrLt9GFw export could not be downloaded: export-download.canva.com blocked from the workspace and the computer went offline)",
+  "carousel": "banners/2026-12-05-BAUBY-carousel/s1-6.jpg",
+  "src": "examples/brain-story-BAUBY/src",
+  "keyframes": "examples/brain-story-BAUBY/ai/bauby_kf1-6.jpg",
+  "photos": "photos/2026-12-05-BAUBY/ (+CREDITS.txt)",
+  "voice": "progress/2026-12-06-BAUBY-voice.mp3 (take 2)"
+ },
+ "steps": {
+  "gemini_keyframes": "done kf1 glass head, kf2 brainstem/pons, kf3 pons slice with ventral damage, kf4 eye, kf5 hospital room by the sea, kf6 hand on letter board (lower rows wrong, hidden by crop/gradient)",
+  "photos": "done Berck Hopital Maritime: c.1900 postcard (PD, crop removes small figures) + 2024 photo (CC0)",
+  "5_video": "done 62.4 s, 1080x1920, -15.2 LUFS, no black/freeze",
+  "5c_carousel_made": "done"
+ },
+ "all_done": false
+}
