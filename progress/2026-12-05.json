@@ -28,5 +28,12 @@
   "5c_carousel": "done (scheduled): post 4e16a94d-4978-425a-8cd3-bbe57a39d16e = TikTok photo carousel ca59752e 10:00, IG carousel e02e2c20 18:00, FB slideshow reel a26dbdf8 18:00 (vidIQ 1ee06cb3)."
  },
  "all_done": false,
- "youtube_url": "https://youtube.com/shorts/QrnaxFa96B8"
+ "youtube_url": "https://youtube.com/shorts/QrnaxFa96B8",
+ "review_1005": {
+  "live_notified": true,
+  "instagram": "https://www.instagram.com/reel/DgjzTjtAJzi/",
+  "facebook": "https://www.facebook.com/reel/2116286425668537",
+  "tiktok_carousel": "https://www.tiktok.com/@motaz.alqawasma/photo/7715726851217411335",
+  "likes_comments": "skipped: built-in browser not reachable (computer offline)"
+ }
 }
