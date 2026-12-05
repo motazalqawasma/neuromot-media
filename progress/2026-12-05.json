@@ -35,5 +35,9 @@
   "facebook": "https://www.facebook.com/reel/2116286425668537",
   "tiktok_carousel": "https://www.tiktok.com/@motaz.alqawasma/photo/7715726851217411335",
   "likes_comments": "skipped: built-in browser not reachable (computer offline)"
+ },
+ "review_1405": {
+  "youtube": "vidIQ status completed with publishAt 14:00; public state not confirmed (youtube.com blocked from workspace, vidIQ credits 3 left, stats cost 5). Motaz notified with link.",
+  "vidiq_credits_left": 3
  }
 }
