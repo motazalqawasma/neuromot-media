@@ -1,0 +1,4 @@
+soph.jpg: Sophiahemmet, Stockholm, main entrance, 9 May 2006. FriskoKry, Wikimedia Commons, CC BY-SA 2.5. Cropped and toned in the video. File: Sophiahemmet_Stockholm_front_20060509.jpg
+perf.jpg: Leksell Gamma Knife Perfexion, Sklifosovsky Institute, Moscow. Mos.ru, Wikimedia Commons, CC BY 4.0. Cropped in the video. File: Leksell_Gamma_Knife_Perfexion.jpg
+Brain surface: FreeSurfer fsaverage5 (via nilearn); cerebellum and brainstem from the MNI ICBM152 template (via nilearn).
+Voice: Kokoro-82M (Apache 2.0), voice am_michael. Runs offline and costs nothing.

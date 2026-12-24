@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:BC;font-weight:600;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:BC;font-weight:700;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:900;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-900-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#15161a;font-family:BC;color:#f3f4f6}
+.l{position:absolute;inset:0}.a{position:absolute}
+#bg{background:radial-gradient(ellipse 900px 1000px at 50% 44%,#4a4d55 0%,#2b2d33 45%,#141519 100%)}
+#gl,#bloom{position:absolute;left:0;top:0;width:1080px;height:1920px}#bloom{mix-blend-mode:screen}
+.huge{font-weight:900;line-height:.8;letter-spacing:-.02em;text-align:center;left:0;width:1080px;white-space:nowrap}
+.hd{font-weight:900;line-height:.92;letter-spacing:-.01em}
+.or{color:#ff9a3c}.sh{text-shadow:0 4px 30px rgba(10,11,14,.75),0 2px 6px rgba(10,11,14,.6)}
+.tag{font-weight:700;font-size:40px;line-height:1.15}
+#cap{left:60px;width:960px;top:1392px;text-align:center;font-weight:800;font-size:88px;line-height:1.02;-webkit-text-stroke:0}
+#cap span{display:inline-block;margin:0 11px;text-shadow:0 0 2px #0b0c0f,0 3px 0 #0b0c0f,0 -2px 0 #0b0c0f,3px 0 0 #0b0c0f,-3px 0 0 #0b0c0f,0 6px 26px rgba(0,0,0,.85)}
+#vig{background:linear-gradient(180deg,rgba(12,13,16,.55) 0,rgba(12,13,16,0) 16%,rgba(12,13,16,0) 62%,rgba(12,13,16,.72) 82%,rgba(12,13,16,.9) 100%)}
+.print{background:#f1f0ec;padding:22px 22px 0;box-shadow:0 50px 90px rgba(0,0,0,.6)}
+.card{background:#ecebe6;color:#1b1c20}
+</style>
+<body><div class=l id=bg></div>
+<div class=l id=back></div>
+<canvas id=gl width=1080 height=1920></canvas><canvas id=bloom width=270 height=480></canvas>
+<div class=l id=mid></div><div class=l id=vig></div><div class=l id=front></div><div class=a id=cap></div>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type=module src=main.js></script>
