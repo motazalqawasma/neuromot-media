@@ -13,8 +13,9 @@
  "status": "Instagram, TikTok, YouTube live 2026-12-24. Facebook is still a draft waiting for approval.",
  "tiktok": "https://www.tiktok.com/@motaz.alqawasma/video/7722937786734529800",
  "youtube": "https://www.youtube.com/shorts/yxxG49nPO-8",
- "todo": {
-  "question_comment": "NOT posted yet on YouTube, TikTok, Instagram (built-in browser failed: could not verify the remote session). Check first that it is not already there. Text: Who was braver? 1 = the patient, 2 = the surgeon. I'll post my own answer with the reason tomorrow.",
-  "playlist": "NOT done: add Short yxxG49nPO-8 to Brain Stories (PLUVvgGTGGKUs)"
- }
+ "done": {
+  "question_comment": "posted 2026-12-24 on YouTube, Instagram and TikTok through Motaz's Chrome (he allowed it)",
+  "playlist": "Short yxxG49nPO-8 saved to Brain Stories"
+ },
+ "open": "Motaz's own answer goes under the question comments on 2026-12-25 (promised 'tomorrow'). Facebook still a draft."
 }
