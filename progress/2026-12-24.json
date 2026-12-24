@@ -2,8 +2,15 @@
  "date": "2026-12-24",
  "format": "BRAIN STORY #16 (code-built 3D scene, free Kokoro voice, no ElevenLabs)",
  "topic": "Gamma Knife, 1968 craniopharyngioma patient",
- "files": {"video": "videos/2026-12-24-GAMMA.mp4", "cover": "banners/2026-12-24-GAMMA-cover-9x16.jpg", "src": "examples/brain-story-GAMMA/src", "photos": "photos/2026-12-24-GAMMA"},
+ "files": {
+  "video": "videos/2026-12-24-GAMMA.mp4",
+  "cover": "banners/2026-12-24-GAMMA-cover-9x16.jpg",
+  "src": "examples/brain-story-GAMMA/src",
+  "photos": "photos/2026-12-24-GAMMA"
+ },
  "vidiq_post": "312c88e3-6da1-4016-b1b9-a13d9807a3cd",
  "instagram": "https://www.instagram.com/reel/DhV1O40OGbz/",
- "status": "Instagram live 2026-12-24. Facebook, TikTok, YouTube are drafts waiting for Motaz's approval."
+ "status": "Instagram, TikTok, YouTube live 2026-12-24. Facebook is still a draft waiting for approval. To do: YouTube playlist Brain Stories, question comments.",
+ "tiktok": "https://www.tiktok.com/@motaz.alqawasma/video/7722937786734529800",
+ "youtube": "https://www.youtube.com/shorts/yxxG49nPO-8"
 }
