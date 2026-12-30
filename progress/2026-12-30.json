@@ -2,6 +2,16 @@
  "date": "2026-12-30",
  "format": "BRAIN STORY #17 (code-built 3D scene, free Kokoro voice)",
  "topic": "Golgi and Cajal, shared 1906 Nobel Prize, neuron doctrine, synaptic cleft",
- "files": {"video": "videos/2026-12-30-CAJAL.mp4", "cover": "banners/2026-12-30-CAJAL-cover-9x16.jpg", "src": "examples/brain-story-CAJAL/src", "photos": "photos/2026-12-30-CAJAL"},
- "status": "Made. Post is a vidIQ draft waiting for Motaz's approval. Nothing published."
+ "files": {
+  "video": "videos/2026-12-30-CAJAL.mp4",
+  "cover": "banners/2026-12-30-CAJAL-cover-9x16.jpg",
+  "src": "examples/brain-story-CAJAL/src",
+  "photos": "photos/2026-12-30-CAJAL"
+ },
+ "status": "Instagram, Facebook, YouTube published 2026-12-30 with Motaz's approval. TikTok was delivered to his TikTok drafts only; he must finish it in the app. Do not publish again.",
+ "vidiq_post": "aa444b1d-97f5-4446-95d0-d31a748c2ae1",
+ "instagram": "https://www.instagram.com/reel/DhlVzIwhw7_/",
+ "facebook": "https://www.facebook.com/reel/2280559386214684",
+ "youtube": "https://www.youtube.com/watch?v=bk6cI51VXXA",
+ "open": "TikTok post, first question comment on each app, YouTube playlist Brain Stories."
 }
