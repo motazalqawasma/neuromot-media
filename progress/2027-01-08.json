@@ -2,6 +2,12 @@
  "date": "2027-01-08",
  "format": "BRAIN STORY #20 (code-built 3D scene, free Kokoro voice am_onyx)",
  "topic": "Joseph Babinski: refused as professor in 1892, the toe sign in 1896",
- "files": {"video": "videos/2027-01-08-BABINSKI.mp4", "cover": "banners/2027-01-08-BABINSKI-cover-9x16.jpg", "src": "examples/brain-story-BABINSKI/src", "photos": "photos/2027-01-08-BABINSKI"},
- "status": "Made. vidIQ draft planned for Fri 2027-01-08 (10:00, YouTube 16:00). Waiting for Motaz's approval; NOT scheduled yet. YouTube part can only be sent after 2026-12-31 10:00 Hebron (3 uploads a day limit)."
+ "files": {
+  "video": "videos/2027-01-08-BABINSKI.mp4",
+  "cover": "banners/2027-01-08-BABINSKI-cover-9x16.jpg",
+  "src": "examples/brain-story-BABINSKI/src",
+  "photos": "photos/2027-01-08-BABINSKI"
+ },
+ "status": "Scheduled in vidIQ with Motaz's approval for Fri 2027-01-08 10:00 (Asia/Hebron): Instagram, Facebook, TikTok. YouTube (16:00) is approved but still a draft: a follow-up on 2026-12-31 10:20 sends it (daily upload limit).",
+ "vidiq_post": "f5b45606-6aa6-4ac7-87c5-1a6b9d751b04"
 }
