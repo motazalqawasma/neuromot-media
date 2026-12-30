@@ -1,0 +1,6 @@
+put(whoosh(1.1,300,2200,.6),K['v'],.3);slam(K['al'])
+sw(K['b']-.05);tick(K['ma']);tick(K['own'])
+sw(K['c']-.05);put(whoosh(.5,900,5200,.55),K['hf']-.2,.3);slam(K['hf']+.2);put(whoosh(.6,3000,600,.3),K['hf']+.8,.14)
+sw(K['sm'],.22);tick(K['m1']);tick(K['m2']);sw(K['o'],.22);tick(K['o1']);tick(K['o2'])
+put(whoosh(1.0,180,1400,.6),K['y'],.26);tick(K['cr']);put(whoosh(1.3,250,2400,.7),K['mv']-.1,.3);tick(K['hi'],.24)
+sw(K['e']-.05);tick(K['e1']);tick(K['e2'])
