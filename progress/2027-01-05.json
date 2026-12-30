@@ -2,6 +2,12 @@
  "date": "2027-01-05",
  "format": "BRAIN STORY #19 (code-built 3D scene, free Kokoro voice am_onyx)",
  "topic": "Edwin Smith Papyrus: oldest written word for brain, case 6 and case 31",
- "files": {"video": "videos/2027-01-05-PAPYRUS.mp4", "cover": "banners/2027-01-05-PAPYRUS-cover-9x16.jpg", "src": "examples/brain-story-PAPYRUS/src", "photos": "photos/2027-01-05-PAPYRUS"},
- "status": "Made. vidIQ draft planned for Tue 2027-01-05 (10:00, YouTube 16:00). Waiting for Motaz's approval; NOT scheduled yet."
+ "files": {
+  "video": "videos/2027-01-05-PAPYRUS.mp4",
+  "cover": "banners/2027-01-05-PAPYRUS-cover-9x16.jpg",
+  "src": "examples/brain-story-PAPYRUS/src",
+  "photos": "photos/2027-01-05-PAPYRUS"
+ },
+ "status": "Scheduled in vidIQ with Motaz's approval for Tue 2027-01-05: Instagram, Facebook, TikTok 10:00, YouTube 16:00 (Asia/Hebron). TikTok may land in his drafts; he finishes it in the app.",
+ "vidiq_post": "d75d045b-b06a-4952-bb68-b16bda6c69d5"
 }
