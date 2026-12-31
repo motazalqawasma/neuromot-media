@@ -1,0 +1,6 @@
+hit(.12,.3);slam(K['dw']);sw(K['b']-.05);sw(K['wi']-.05,.2);tick(K['wi']+.2);sw(K['wr']-.05,.2);tick(K['wr']+.2)
+put(whoosh(1.9,200,1500,.7),K['i']+.2,.26);hit(K['ri'],.34)
+put(thud(.35,170,60),K['cl']+.1,.45);put(whoosh(1.3,300,1700,.6),K['ot']+.1,.26);tick(K['nc'],.24)
+sw(K['n']-.05);hit(K['ne'],.44);sw(K['q']-.05)
+for i in range(20):put(click(1000+i*50),K['q']+.3+i*.055,.08,(i%5-2)*.15)
+hit(K['sp']+.2,.32);sw(K['e']-.05);tick(K['e1']);put(whoosh(.6,250,1300,.6),K['e2']-.05,.24);tick(K['e2']+.3)
