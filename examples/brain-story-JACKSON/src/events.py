@@ -1,0 +1,8 @@
+hit(.12,.3)
+for i in range(22):put(thud(.05,240,140),.1+i*.137,.13,(i%3-1)*.2)
+slam(K['ar']);slam(K['fa']);sw(K['b']-.05);hit(K['jj'],.36);sw(K['i']-.05)
+for i in range(5):put(click(900+i*150),K['i']+.25+i*.45,.14,(i-2)*.15)
+hit(K['mp'],.34);sw(K['sv']-.05);sw(K['sv']+.7,.2);sw(K['tw'],.2)
+for i in range(8):put(click(2400+(i%3)*500),K['el']+.05+i*.05,.10,(i%3-1)*.2)
+sw(K['m']-.05);tick(K['ha']);tick(K['fc']);tick(K['lg']);sw(K['e']-.05)
+for k in('e1','e2','e3'):tick(K[k])
