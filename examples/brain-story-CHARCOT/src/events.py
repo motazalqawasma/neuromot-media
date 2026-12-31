@@ -1,0 +1,6 @@
+hit(.12,.3);slam(K['rc'])
+for i in range(16):put(click(2600+(i%3)*400),K['rc']+.35+i*.092,.13,(i%2)*.4-.2)
+sw(K['b']-.05);tick(K['mm']);hit(K['ch'],.38);sw(K['d']-.05);sw(K['d1']-.35,.2);sw(K['d2'],.2)
+sw(K['u']-.05)
+for i in range(10):put(thud(.12,300,160),K['pa']+i*.07,.2)
+sw(K['y']-.05);put(whoosh(1.1,900,250,.4),K['dm'],.22);put(whoosh(.8,500,140,.4),K['sl'],.22);hit(K['yr'],.38);hit(K['ms'],.42);sw(K['e']-.05);tick(K['e1']);tick(K['e2'])
