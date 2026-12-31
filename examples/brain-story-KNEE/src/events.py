@@ -1,0 +1,6 @@
+hit(.12,.3);put(thud(.25,260,80),K['kn']+.25,.5);put(whoosh(.5,300,1200,.5),K['kn']+.34,.2);sw(K['jo']-.05,.2);tick(K['mo'])
+sw(K['b']-.05);sw(K['er']-.05,.2);sw(K['we']-.05,.2);sw(K['p']-.05);tick(K['bo']+.25);tick(K['bo']+.5);hit(K['fi'],.36)
+sw(K['d']-.05);tick(K['rf']);tick(K['wm']);hit(K['rt'],.42)
+sw(K['y']-.05);put(thud(.25,260,80),K['st']+.1,.5);put(whoosh(K['co']-K['si']+.1,400,2200,.8),K['si'],.24);tick(K['co']);put(whoosh(.6,2200,400,.3),K['ba']-.15,.24);put(thud(.3,170,70),K['ba']+.55,.3);hit(K['br'],.34)
+sw(K['e']-.05)
+for k in('e1','e2','e3'):tick(K[k])
