@@ -1,0 +1,6 @@
+const OP={value:0};
+/* lower spine, cut in half */
+const SP=new T.Group();sc.add(SP);
+const cut=(c,cc)=>new T.ShaderMaterial({side:T.DoubleSide,uniforms:{op:OP,c:{value:new T.Color(...c)},cc:{value:new T.Color(...cc)}},vertexShader:`varying vec3 n,v,p,q0;void main(){vec4 q=modelMatrix*vec4(position,1.);q0=q.xyz;p=position;n=normalize(mat3(modelMatrix)*normal);v=cameraPosition-q.xyz;gl_Position=projectionMatrix*viewMatrix*q;}`,fragmentShader:`uniform vec3 c,cc;uniform float op;varying vec3 n,v,p,q0;float h(vec3 a){return fract(sin(dot(floor(a),vec3(12.9,78.2,37.7)))*43758.5);}void main(){if(q0.x>0.)discard;if(op>0.&&q0.y-p.y>-1.&&q0.y-p.y<31.&&q0.z<mix(-95.,-20.5,op))discard;vec3 g=normalize(n);if(dot(g,normalize(v))<0.){float s=h(q0*2.6)*.09+.05*sin(q0.y*.9+q0.z*.7)*sin(q0.z*1.1-q0.y*.4);gl_FragColor=vec4(cc*(.94+s),1.);return;}${LIT}gl_FragColor=vec4(pow(c*(.22+.8*d+.25*d2)+f*.25,vec3(.94)),1.);}`});
+const vg=await load('vert.bin'),bone=cut([.84,.82,.78],[.66,.56,.44]),disc=cut([.45,.48,.55],[.30,.33,.40]);const YS=[-90,-60,-30,0,30,60,90];
+YS.forEach(y=>{const m=new T.Mesh(vg,bone);m.position.y=y;SP.add(m);const d=new T.Mesh(new T.CylinderGeometry(17.6,17.6,8.2,48),disc);d.scale.z=.82;d.position.set(0,y+15,8);SP.add(d)});
